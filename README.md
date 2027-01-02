@@ -90,6 +90,12 @@ domain/{도메인}/
 
 ## 협업 규칙
 
+아래는 요약입니다. 전체 규칙은 노션을 확인합니다.
+
+- [협업 규칙](https://app.notion.com/p/4408f466885d801fbdd3f8255b2b5ab7)
+- [Git Convention](https://app.notion.com/p/Git-Convention-4408f466885d8094b97df3a8f7672d3f)
+- [Backend Code Convention](https://app.notion.com/p/Backend-Code-Convention-4408f466885d8087ad3dc225acb859ad)
+
 ### 브랜치
 
 - 작업 브랜치는 최신 `dev`에서 `타입/#이슈번호-작업내용` 형식으로 만듭니다. 예: `feat/#12-login-api`
